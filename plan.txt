@@ -1,13 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.11.27 16:45 (friss) -> ENABLED. Spreadek normálisak (EURUSD 12, USDCHF 13 pt).
-# WAIT: 1 db. USDCHF-202611271545 long (zóna 0.83550-0.83599, extrém 0.83470) -> REJECT (következetesen az előző órával):
-#   kis intraday söprés (0.83470), a H1 swing low 0.83415 érintetlen; D1 trend lefelé (0.8444 -> 0.8285);
-#   0.83710 (11.25 D1 csúcs = mai csúcs) erős ellenállás a 2R cél előtt; Black Friday délután, vékony piac, 24h időstop a hétvégén át.
-# Hír (17:00-20:00 UTC): rövidített US kereskedés (Thanksgiving utáni péntek), nagy hatású esemény a 7 pár devizáira nem ismert. Nincs BLACKOUT.
-# Tanulság: nincs új CLOSED. Taken 2 = -2R (USDCAD, EURUSD SL); elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
+# Adat: META utc=2026.11.30 06:45 (friss) -> ENABLED. Spreadek normálisak (EURUSD 16, USDCHF 19, NZDUSD 43 pt - hétfő reggeli, elfogadható).
+# WAIT: 0 db -> nincs REJECT.
+# LIVE: USDCAD-202611271700 short (entry 11.27 18:00) még LIVE a hétvégén át; a 24h időstopnak hétfő nyitáskor zárnia kellene - EA-oldalon ellenőrizendő.
+# Hír (07:00-10:00 UTC): csak közepes hatású adatok (német tartományi CPI-k, svájci KOF 08:00, UK hitelezési adatok 09:30); a német országos CPI később (~13:00). Nagy hatású esemény nem ismert -> nincs BLACKOUT.
+# Tanulság: nincs új CLOSED a legutóbbi terv óta. Összesen taken 2 = -2R (USDCAD, EURUSD SL); elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
 # ALLOW: minden pár both; nincs egyértelmű H4/D1 ok iránytiltásra a következő órára.
-GENERATED;2026.11.27 16:56
-VALID_UNTIL;2026.11.27 18:16
+GENERATED;2026.11.30 06:53
+VALID_UNTIL;2026.11.30 08:13
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
@@ -16,4 +15,3 @@ ALLOW;USDCHF;both
 ALLOW;USDCAD;both
 ALLOW;AUDUSD;both
 ALLOW;NZDUSD;both
-REJECT;USDCHF-202611271545;kis söprés, D1 downtrend, 0.8371 ellenállás a cél előtt, vékony péntek/hétvége
