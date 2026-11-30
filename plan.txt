@@ -1,13 +1,15 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.11.30 14:45 (friss) -> ENABLED. Spreadek normálisak (EURUSD 16, GBPUSD 32, USDJPY 30, NZDUSD 43 pt).
+# ADATHIBA: META utc=2026.11.30 15:45 friss, de az utolsó lezárt gyertya minden páron 2026.11.27 23:30 szerveridő (21:30 UTC, péntek);
+#   hétfő 15:45 UTC-kor nincs új M15/H1/H4/D1 gyertya, a bid ~péntek záró (EURUSD 1.09316). Az MT5 árfolyam-feed befagyott (demo szerver kapcsolat?).
+#   Befagyott feeden nem lehet érdemben szűrni/kereskedni -> ENABLED;0, amíg a gyertyák nem frissülnek.
 # WAIT: 0 db -> nincs REJECT.
-# LIVE: USDCAD-202611271700 short (entry 11.27 18:00) még mindig LIVE; a 24h időstop rég lejárt - EA-oldali időstop-kezelést ellenőrizni kell.
-# Hír (15:00-18:00 UTC): nagy hatású esemény nem ismert (Chicago PMI 14:45 lezajlott). Nincs BLACKOUT.
+# LIVE: USDCAD-202611271700 short (entry 11.27 18:00) még LIVE; a 24h időstop lejárt - a feed-hiba miatt az EA nem tudja zárni/kezelni.
+# Hír (16:00-19:00 UTC): nagy hatású esemény nem ismert. Nincs BLACKOUT.
 # Tanulság: nincs új CLOSED. Taken 2 db = -2R; elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
-# ALLOW: minden pár both; nincs egyértelmű H4/D1 ok iránytiltásra.
-GENERATED;2026.11.30 14:55
-VALID_UNTIL;2026.11.30 16:15
-ENABLED;1
+# ALLOW: both mindenhol (ENABLED;0 felülírja).
+GENERATED;2026.11.30 15:55
+VALID_UNTIL;2026.11.30 17:15
+ENABLED;0
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
 ALLOW;USDJPY;both
