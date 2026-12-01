@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.01 11:45 friss (spread 2-4 pt, normál) -> ENABLED;1.
+# Adat: META utc=2026.12.01 12:45 friss (spread normál) -> ENABLED;1.
 # WAIT: 0 db -> nincs REJECT.
-# FIGYELEM: USDCAD-202611271700 short (SL 1.42608) továbbra is LIVE; bid 1.42617, a 11.30-i D1 high (1.42919) alapján SL-nek már ütnie kellett, és a 24h időstop is lejárt. Kézi ellenőrzés javasolt.
-# Hír (12:00-15:00 UTC): US ISM feldolgozóipar 15:00 -> BLACKOUT USD (EA ±10 percet ad hozzá). Más nagy hatású esemény nincs a 7 pár devizáira.
+# FIGYELEM: USDCAD-202611271700 short (SL 1.42608) még mindig LIVE; a 11.30-i D1 high 1.42919 > SL, és a 24h időstop is régen lejárt. Kézi ellenőrzés javasolt (EA SL/időstop kezelés?).
+# Hír (13:00-16:00 UTC): US ISM feldolgozóipar (+ JOLTS) 15:00 -> BLACKOUT USD (EA ±10 percet ad hozzá). Más nagy hatású esemény nincs a 7 pár devizáira.
 # Tanulság: nincs új CLOSED. Taken 2 db = -2R; elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
 # ALLOW: both mindenhol - H4/D1 nem ad egyértelmű okot iránytiltásra.
-GENERATED;2026.12.01 11:55
-VALID_UNTIL;2026.12.01 13:15
+GENERATED;2026.12.01 12:55
+VALID_UNTIL;2026.12.01 14:15
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
