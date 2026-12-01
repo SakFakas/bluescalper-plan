@@ -1,13 +1,13 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# ADATHIBA (továbbra is): META utc=2026.12.01 07:45 friss, de az utolsó lezárt M15 gyertya minden páron 2026.11.27 23:30 szerveridő (21:30 UTC, péntek);
-#   kedd 07:45-kor sincs új gyertya, a bid változatlan (EURUSD 1.09316). Az MT5 árfolyam-feed befagyott -> ENABLED;0, amíg a gyertyák nem frissülnek.
+# ADATHIBA (továbbra is): META utc=2026.12.01 08:45 friss, de az utolsó lezárt M15 gyertya minden páron 2026.11.27 23:30 szerveridő (21:30 UTC, péntek);
+#   kedd 08:45-kor sincs új gyertya, a bid változatlan (EURUSD 1.09316). Az MT5 árfolyam-feed befagyott -> ENABLED;0, amíg a gyertyák nem frissülnek.
 # WAIT: 0 db -> nincs REJECT.
 # LIVE: USDCAD-202611271700 short még LIVE; 24h időstop rég lejárt, a feed-hiba miatt az EA nem kezeli. Kézi ellenőrzés javasolt.
-# Hír (08:00-11:00 UTC): nagy hatású nincs (US ISM 15:00 kívül esik). Nincs BLACKOUT (ENABLED;0 úgyis tilt).
+# Hír (09:00-12:00 UTC): csak közepes (EZ/UK végleges feldolgozóipari PMI 09:00/09:30); US ISM 15:00 kívül esik. Nincs BLACKOUT (ENABLED;0 úgyis tilt).
 # Tanulság: nincs új CLOSED. Taken 2 db = -2R; elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
 # ALLOW: both mindenhol (ENABLED;0 felülírja).
-GENERATED;2026.12.01 07:53
-VALID_UNTIL;2026.12.01 09:13
+GENERATED;2026.12.01 08:54
+VALID_UNTIL;2026.12.01 10:14
 ENABLED;0
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
