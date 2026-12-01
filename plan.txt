@@ -1,12 +1,13 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.01 12:45 friss (spread normál) -> ENABLED;1.
-# WAIT: 0 db -> nincs REJECT.
-# FIGYELEM: USDCAD-202611271700 short (SL 1.42608) még mindig LIVE; a 11.30-i D1 high 1.42919 > SL, és a 24h időstop is régen lejárt. Kézi ellenőrzés javasolt (EA SL/időstop kezelés?).
-# Hír (13:00-16:00 UTC): US ISM feldolgozóipar (+ JOLTS) 15:00 -> BLACKOUT USD (EA ±10 percet ad hozzá). Más nagy hatású esemény nincs a 7 pár devizáira.
-# Tanulság: nincs új CLOSED. Taken 2 db = -2R; elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
+# Adat: META utc=2026.12.01 13:45 friss, spread normál (2-5 pt) -> ENABLED;1.
+# WAIT: 1 db. EURUSD-202612011300 short (zóna 1.09211-1.09225, extreme 1.09254): H4/D1 lefelé, a setup trendirányú, de az ár már ~26 pippel a zóna alatt (1.0895);
+#   visszateszt csak 14-15 óra között jöhetne, így az ISM (15:00 USD) a trade első órájába esne -> REJECT (ugyanaz a szabály, mint GBPUSD-202611251230 esetén).
+# FIGYELEM: USDCAD-202611271700 short (SL 1.42608) továbbra is LIVE, bid 1.42637 > SL, 24h időstop rég lejárt. Kézi ellenőrzés kell (EA SL/időstop kezelés).
+# Hír (14:00-17:00 UTC): US ISM feldolgozóipar (+ JOLTS) 15:00 -> BLACKOUT USD. Más nagy hatású esemény nem ismert a 7 pár devizáira.
+# Tanulság: nincs új CLOSED. Taken 2 db = -2R (USDCAD, EURUSD); elutasított GBPUSD SHADOW -1R (jó elutasítás). Szabályok változatlanok.
 # ALLOW: both mindenhol - H4/D1 nem ad egyértelmű okot iránytiltásra.
-GENERATED;2026.12.01 12:55
-VALID_UNTIL;2026.12.01 14:15
+GENERATED;2026.12.01 13:57
+VALID_UNTIL;2026.12.01 15:17
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
@@ -15,4 +16,5 @@ ALLOW;USDCHF;both
 ALLOW;USDCAD;both
 ALLOW;AUDUSD;both
 ALLOW;NZDUSD;both
+REJECT;EURUSD-202612011300;ISM 15:00 USD a trade első órájában, ár 26 pippel a zóna alatt
 BLACKOUT;2026.12.01 15:00;2026.12.01 15:05;USD
