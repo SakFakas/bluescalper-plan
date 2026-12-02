@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.02 09:45 friss (2,5 órán belül), spreadek normálisak (3-4 pt) -> ENABLED;1.
-# WAIT: 1 db. USDCHF-202612020800 long: D1 emelkedő (0.8310->0.8471 két nap), H4 felfelé, trenddel megy, spread 4pt, nincs kemény szint a 2R előtt -> ENGEDVE.
-# Hír 10-13 UTC: nincs megerősített nagy hatású esemény (a keresés nem adott pontos naptárat; US ADP 13:15 már a ablakon kívül) -> nincs BLACKOUT.
+# Adat: META utc=2026.12.02 10:45 friss (2,5 órán belül), spreadek normálisak (3-4 pt) -> ENABLED;1.
+# WAIT: 1 db. USDCHF-202612020800 long: D1/H4 felfelé, trenddel megy, spread 3pt, ár 0.8490 a zóna (0.8452-0.8464) fölött, nincs kemény szint a 2R előtt -> ENGEDVE.
+# Hír ~11-14 UTC: nincs megerősített nagy hatású esemény (a keresés nem adott pontos 2026.12.02-i naptárat; US ADP ~13:15 közepes hatású, nem blackout) -> nincs BLACKOUT.
 # Tanulság: legutóbbi CLOSED: 3 taken SL (-1R: USDCAD, EURUSD, AUDUSD), a hírre elutasított GBPUSD is SL lett. Szabályok változatlanok, a minta-méret kicsi.
-# FIGYELEM: USDCAD-202611271700 LIVE még mindig, bars=113 (>96 = 24h időstop) -> kézi ellenőrzés kell.
+# FIGYELEM: USDCAD-202611271700 LIVE még mindig, bars=117 (>96 = 24h időstop) -> kézi ellenőrzés kell.
 # ALLOW: both mindenhol - H4/D1 nem ad egyértelmű okot iránytiltásra.
-GENERATED;2026.12.02 09:53
-VALID_UNTIL;2026.12.02 11:13
+GENERATED;2026.12.02 10:55
+VALID_UNTIL;2026.12.02 12:15
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
