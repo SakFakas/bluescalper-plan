@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.02 06:45 friss, spread normál (3-5 pt) -> ENABLED;1.
-# WAIT: 0 db -> nincs mit elvetni. Utolsó setupok (EURUSD/NZDUSD/AUDUSD 12.01) mind EXPIRED no_retest.
-# FIGYELEM: USDCAD-202611271700 short (SL 1.42608, ár ~1.4256) továbbra is LIVE, 24h időstop napok óta lejárt -> kézi ellenőrzés kell (EA időstop/állapotkezelés).
-# Hír (07:00-10:00 UTC): a naptárkeresés nem adott megbízható, ellenőrizhető nagy hatású eseményt -> nincs BLACKOUT.
-# Tanulság: nincs új CLOSED. Szabályok változatlanok.
+# Adat: META utc=2026.12.02 07:45 friss, spread normál (4 pt) -> ENABLED;1.
+# WAIT: 1 db (AUDUSD-202612020730 short, zóna 0.66319-0.66328). D1/H4 oldalazó (0.659-0.668 sáv), nincs erős ellentrend, nincs közeli kemény szint a 2R előtt, nincs hír -> ENGEDVE.
+# FIGYELEM: USDCAD-202611271700 short továbbra is LIVE (bars=105), 24h időstop rég lejárt -> kézi ellenőrzés kell.
+# Hír (08-11 UTC): csak Lagarde 08:40 (közepes), CHF CPI 07:30 már lement; nincs nagy hatású esemény -> nincs BLACKOUT.
+# Tanulság: legutóbbi CLOSED-ok: 2 taken SL (-1R), 1 elutasított GBPUSD is SL lett (az elutasítás helyes volt). Szabályok változatlanok.
 # ALLOW: both mindenhol - H4/D1 nem ad egyértelmű okot iránytiltásra.
-GENERATED;2026.12.02 06:55
-VALID_UNTIL;2026.12.02 08:15
+GENERATED;2026.12.02 07:56
+VALID_UNTIL;2026.12.02 09:16
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
