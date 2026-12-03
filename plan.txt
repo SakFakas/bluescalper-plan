@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.03 06:45 friss -> ENABLED;1.
+# Adat: META utc=2026.12.03 07:45 friss, árak mozognak, spread normális (3-5 pont) -> ENABLED;1.
 # WAIT: 0 db -> nincs REJECT.
-# Hír következő ~3 óra: Lagarde (ECB) beszéd ~09:00 (egy forrás) -> óvatosságból EUR BLACKOUT. Más nagy hatású eseményt nem találtam.
-# Tanulság: EURUSD-202612020815 short taken TP (+1.97R, H4 eséssel egy irányba), AUDUSD-202612020730 taken SL (-1R, 11 perc). Kis minta, szabályok változatlanok.
-# FIGYELEM: USDCAD-202611271700 (short, SL 1.42608) még LIVE, bars=197 (>96 = 24h időstop), pedig a 11.30 05:45 (szerver idő) M15 high 1.42625 elérte az SL-t -> kézi ellenőrzés kell.
-# ALLOW: both mindenhol - nincs elég egyértelmű H4/D1 ok iránytiltásra.
-GENERATED;2026.12.03 06:53
-VALID_UNTIL;2026.12.03 08:13
+# Hír következő ~3 óra: Lagarde (ECB) beszéd 09:00 -> EUR BLACKOUT. EZ PPI 10:00 közepes hatású, nincs blackout. (ISM services 15:00, jobless claims 13:30 az ablakon kívül.)
+# Tanulság: a 12.03 07:00 UTC utáni új mérésben még nincs észlelt/lezárt setup.
+# MEGJEGYZÉS: a régi USDCAD-202611271700 (mérés előtti) még LIVE-ként szerepel a setups.csv-ben (bars=201), nem lett position_lost -> érdemes kézzel ellenőrizni.
+# ALLOW: both mindenhol - a H4 ellentrendet az EA kezeli, más egyértelmű tiltó ok nincs.
+GENERATED;2026.12.03 07:53
+VALID_UNTIL;2026.12.03 09:13
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
