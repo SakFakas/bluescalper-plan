@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.04 09:45 friss, árak mozognak, spread normális (3-5 pont) -> ENABLED;1.
+# Adat: META utc=2026.12.04 10:45 friss, árak mozognak, spread normális (3-5 pont) -> ENABLED;1.
 # WAIT: 0 db -> nincs REJECT.
-# Hír: a következő ~3 órában nincs nagy hatású esemény. 13:30 US NFP + átlagbér + munkanélküliség, kanadai foglalkoztatás -> USD és CAD blackout előre beírva.
+# Hír: 13:30 US NFP + átlagbér + munkanélküliség, kanadai foglalkoztatás -> USD és CAD blackout. 15:00 UoM (közepes hatás) -> nincs blackout.
 # Tanulság (12.03 07:00 UTC óta): 1 setup (EURUSD-202612030815 short), belépés előtt invalidálódott; lezárt trade nincs, következtetés még nem vonható le.
-# ALLOW: both mindenhol - a H4 ellentrendet az EA kezeli, más egyértelmű tiltó ok most nincs.
-GENERATED;2026.12.04 09:53
-VALID_UNTIL;2026.12.04 11:13
+# ALLOW: both mindenhol - a H4 ellentrendet az EA kezeli, a híreket a blackout fedi.
+GENERATED;2026.12.04 10:53
+VALID_UNTIL;2026.12.04 12:13
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
