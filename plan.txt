@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.03 16:45 friss, árak mozognak, spread normális (2-5 pont) -> ENABLED;1.
+# Adat: META utc=2026.12.04 06:45 friss, árak mozognak, spread normális (3-5 pont) -> ENABLED;1.
 # WAIT: 0 db -> nincs REJECT.
-# Hír következő ~3 óra: naptár szerint nincs hátralévő nagy hatású esemény vagy ismert jegybanki beszéd -> nincs BLACKOUT. Holnap (12.04) 13:30 NFP + kanadai munkaerőpiac.
-# USDJPY: jen-intervenciós figyelem (160.9 körül), de megerősített beavatkozás vagy ütemezett esemény nincs -> nem tiltok irányt.
+# Hír következő ~3 óra: nincs nagy hatású esemény (09:30 UK építőipari PMI, 10:00 EZ kiskereskedelem: alacsony hatás) -> nincs BLACKOUT. Ma 13:30 NFP + kanadai munkaerőpiac (USD, CAD): a következő futások tegyék be a blackoutot.
+# USDJPY: 161 közelében japán szóbeli intervenciós figyelmeztetés, de megerősített beavatkozás vagy ütemezett esemény nincs -> nem tiltok irányt.
 # Tanulság (12.03 07:00 UTC óta): 1 setup (EURUSD-202612030815 short), belépés előtt invalidálódott; lezárt trade nincs, következtetés még nem vonható le.
 # ALLOW: both mindenhol - a H4 ellentrendet az EA kezeli, más egyértelmű tiltó ok nincs.
-GENERATED;2026.12.03 16:54
-VALID_UNTIL;2026.12.03 18:14
+GENERATED;2026.12.04 06:52
+VALID_UNTIL;2026.12.04 08:12
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
