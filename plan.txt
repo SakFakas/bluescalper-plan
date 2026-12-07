@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.07 06:45 friss, árak mozognak (M15 gyertyák frissek), spread 3-5 pont -> ENABLED;1.
-# WAIT: 1 db (USDCAD-202612070630 short) -> engedve: a 2R cél (~1.4221) előtt nincs erős szint (H1 mélypont 1.4203, kerek 1.4200 már a cél mögött), spread normális, CAD/USD hír nincs.
-# Hír: hétfő reggel, a következő ~3 órára nincs megerősített nagy hatású esemény (csak alacsony hatású EU adatok, pl. Sentix) -> nincs blackout. Naptárforrás tartalma nem volt olvasható, óvatos becslés.
-# Tanulság (12.03 07:00 UTC óta): 4 setup, mind CANCELLED invalidated (belépés előtt), lezárt trade nincs, következtetés nem vonható le.
+# Adat: META utc=2026.12.07 07:45 friss, árak mozognak (M15 gyertyák 09:15/09:30 szerveridő), spread 4 pont -> ENABLED;1.
+# WAIT: 0 db -> nincs mit elvetni. (USDCAD-202612070630 short már LIVE, nem érintjük.)
+# Hír: EZ GDP 3. becslés / EZ foglalkoztatás / JP GDP (alacsony-közepes), BoE Bailey/Breeden/Ramsden beszédek (időpont nem megerősített) -> nincs blackout, kis bizonytalanság nem ok. Forrás: Newsquawk heti naptár.
+# Tanulság (12.03 07:00 UTC óta): 4 setup, 3 CANCELLED invalidated belépés előtt, 1 LIVE (USDCAD, még nyitott); lezárt trade nincs, következtetés nem vonható le.
 # ALLOW: both mindenhol - nincs egyértelmű ok
-GENERATED;2026.12.07 06:52
-VALID_UNTIL;2026.12.07 08:12
+GENERATED;2026.12.07 07:56
+VALID_UNTIL;2026.12.07 09:16
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
