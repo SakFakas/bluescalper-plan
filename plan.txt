@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.08 13:45 friss, árak mozognak, spread 3-5 pont -> ENABLED;1.
-# WAIT: 1 db. USDCAD-202612080930 long engedve: nincs nagy hatású hír a következő órákban, spread normális; a cél (~1.4275) előtt nincs erős H1/H4 szint a mai csúcsig (~1.4277).
-# Hír (~14:00-17:00): nagy hatású esemény nincs (RBA már lement, JOLTS 12.01-én volt) -> nincs blackout.
-# Előretekintés: 12.09 14:45 BoC, 19:00 FOMC.
+# Adat: META utc=2026.12.08 14:45 friss, árak mozognak, spread 3-4 pont -> ENABLED;1.
+# WAIT: 1 db. USDCAD-202612080930 long engedve: nincs nagy hatású hír a következő órákban, spread normális; a ~2R cél (~1.4275-1.4278) a mai csúcs (1.4277) szintjén van, nem jóval mögötte.
+# Hír (~15:00-18:00): nagy hatású esemény nincs (18:00 US 10 éves aukció, nem blackout) -> nincs blackout.
+# Előretekintés: 12.09 BoC és FOMC, 12.10 US CPI.
 # Tanulság (12.03 07:00 UTC óta): 7 lezárult setup: 3 CANCELLED invalidated, 1 EXPIRED no_retest, 3 CLOSED -1R (USDCAD short taken; 2 USDJPY short h4_counter papíron). Kevés a minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - nincs egyértelmű ok a tiltásra.
-GENERATED;2026.12.08 13:52
-VALID_UNTIL;2026.12.08 15:12
+GENERATED;2026.12.08 14:52
+VALID_UNTIL;2026.12.08 16:12
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
