@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.08 07:45 friss, árak mozognak, spread 3-5 pont -> ENABLED;1.
-# WAIT: 1 db (USDJPY-202612080715 short) - engedve: nincs hír, spread normális, a 2R cél (~160.28) az előző napi mélypont (160.21) fölött van.
-# Hír (08:00-11:00): nagy hatású esemény nem azonosítható (német ipari termelés 07:00 lezajlott) -> nincs blackout.
-# Tanulság (12.03 07:00 UTC óta): 6 lezárult setup: 3 CANCELLED invalidated, 1 EXPIRED no_retest, 2 CLOSED -1R (USDCAD short taken; USDJPY short h4_counter, papíron). Túl kevés minta a következtetéshez.
+# Adat: META utc=2026.12.08 08:45 friss, árak mozognak, spread 2-5 pont -> ENABLED;1.
+# WAIT: 0 db. USDJPY-202612080715 short már SHADOW (h4_counter), papíron fut.
+# Hír (~09:00-12:00): nagy hatású esemény nem azonosítható (RBA 03:30/04:30 lezajlott) -> nincs blackout.
+# Tanulság (12.03 07:00 UTC óta): változatlan - 6 lezárult setup: 3 CANCELLED invalidated, 1 EXPIRED no_retest, 2 CLOSED -1R (USDCAD short taken; USDJPY short h4_counter, papíron). Túl kevés minta a következtetéshez.
 # ALLOW: both mindenhol - nincs egyértelmű ok a tiltásra.
-GENERATED;2026.12.08 07:52
-VALID_UNTIL;2026.12.08 09:12
+GENERATED;2026.12.08 08:53
+VALID_UNTIL;2026.12.08 10:13
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
