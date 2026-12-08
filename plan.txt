@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.07 16:45 friss, árak mozognak, spread 3-5 pont -> ENABLED;1.
-# WAIT: 1 db. AUDUSD-202612071300 short (zóna 0.66009-0.66021, ár 0.6585, SL 0.66057): nincs erős szint a 2R cél előtt, hír nincs -> engedve.
-# Hír (17:00-20:00): hétfő este, csendes; nagy hatású esemény nem azonosítható (BoE/ECB beszéd időpont nélkül, másodlagos) -> nincs blackout.
-# Tanulság (12.03 07:00 UTC óta): 6 setup: 3 CANCELLED invalidated belépés előtt, 1 CLOSED (USDCAD short taken, -1R SL), 1 SHADOW h4_counter (USDJPY, fut), 1 WAIT. Egy lezárt trade -> következtetés nem vonható le.
-# ALLOW: both mindenhol - nincs egyértelmű ok
-GENERATED;2026.12.07 16:53
-VALID_UNTIL;2026.12.07 18:13
+# Adat: META utc=2026.12.08 06:45 friss, árak mozognak, spread 2-5 pont -> ENABLED;1.
+# WAIT: 0 db.
+# Hír (07:00-10:00): nagy hatású esemény nem azonosítható (RBA döntés 03:30 és sajtótájékoztató 04:30 már lezajlott) -> nincs blackout.
+# Tanulság (12.03 07:00 UTC óta): 6 setup: 3 CANCELLED invalidated, 1 EXPIRED no_retest, 2 CLOSED -1R (USDCAD short taken; USDJPY short h4_counter, papíron). Túl kevés minta a következtetéshez.
+# ALLOW: both mindenhol - nincs egyértelmű ok a tiltásra.
+GENERATED;2026.12.08 06:52
+VALID_UNTIL;2026.12.08 08:12
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
