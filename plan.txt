@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.09 15:45 friss (7 pár), árak mozognak, spread 3-5 pont -> ENABLED;1.
+# Adat: META utc=2026.12.09 16:45 friss (7 pár), árak mozognak, spread 3-5 pont -> ENABLED;1.
 # WAIT: 0 db, nincs mit elvetni.
-# Hír (~16:00-19:00): 19:00 Fed (FOMC) döntés, 19:30 Warsh sajtótájékoztató (USD) -> blackout 19:00-19:45. A BoC döntés (14:45) és a Macklem-sajtó már lezajlott. 12.10 US CPI.
+# Hír (~17:00-20:00): 19:00 Fed (FOMC) döntés, 19:30 Warsh sajtótájékoztató (USD) -> blackout 19:00-19:45. 12.10 US CPI.
 # Tanulság (12.03 07:00 UTC óta): lezárt: 3 CLOSED -1R (USDCAD short taken; 2 USDJPY short h4_counter papíron), 1 CLOSED +2R (GBPUSD long taken). Kevés a minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - nincs egyértelmű ok a tiltásra.
-GENERATED;2026.12.09 15:52
-VALID_UNTIL;2026.12.09 17:12
+GENERATED;2026.12.09 16:52
+VALID_UNTIL;2026.12.09 18:12
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
