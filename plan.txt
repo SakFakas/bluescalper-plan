@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.09 11:45 friss, árak mozognak, spread 4-5 pont -> ENABLED;1.
-# WAIT: 0 db (GBPUSD-202612090800 már LIVE) -> nincs döntés.
-# Hír (~12:00-15:00): nagy hatású esemény nincs a sávban -> nincs blackout. Később: 15:00 BoC (CAD), 19:00 Fed (USD); 12.10 US CPI.
+# Adat: META utc=2026.12.09 12:45 friss, árak mozognak, spread 4-5 pont -> ENABLED;1.
+# WAIT: 0 db (GBPUSD-202612090800 LIVE) -> nincs döntés.
+# Hír (~13:00-16:00): 15:00 Bank of Canada kamatdöntés (CAD) -> blackout. Később: 19:00 Fed (USD); 12.10 US CPI.
 # Tanulság (12.03 07:00 UTC óta): 11 észlelt setup: 4 CANCELLED invalidated, 3 EXPIRED no_retest, 3 CLOSED -1R (USDCAD short taken; 2 USDJPY short h4_counter papíron), 1 LIVE. Kevés a minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - nincs egyértelmű ok a tiltásra.
-GENERATED;2026.12.09 11:52
-VALID_UNTIL;2026.12.09 13:12
+GENERATED;2026.12.09 12:53
+VALID_UNTIL;2026.12.09 14:13
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
@@ -14,3 +14,4 @@ ALLOW;USDCHF;both
 ALLOW;USDCAD;both
 ALLOW;AUDUSD;both
 ALLOW;NZDUSD;both
+BLACKOUT;2026.12.09 15:00;2026.12.09 15:30;CAD
