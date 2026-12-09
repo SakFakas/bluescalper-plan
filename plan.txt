@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.09 08:45 friss, árak mozognak, spread 3-5 pont -> ENABLED;1.
-# WAIT: 1 db (GBPUSD-202612090800 long) - nincs megnevezhető ok az elvetésre, engedve.
-# Hír (~09:00-12:00): nagy hatású esemény nincs -> nincs blackout. Később: 19:00 FOMC + SEP + sajtótájékoztató (USD); 12.10 US CPI.
+# Adat: META utc=2026.12.09 09:45 friss, árak mozognak, spread 3-4 pont -> ENABLED;1.
+# WAIT: 1 db (GBPUSD-202612090800 long) - ár a zóna felett, 2R előtt nincs közeli erős szint (előző napi csúcs 1.30193 alatta), nincs megnevezhető ok -> engedve.
+# Hír (~10:00-13:00): nagy hatású esemény nincs -> nincs blackout. Később: 19:00 FOMC + SEP + sajtótájékoztató (USD); 12.10 US CPI.
 # Tanulság (12.03 07:00 UTC óta): 10 lezárult setup: 4 CANCELLED invalidated, 3 EXPIRED no_retest, 3 CLOSED -1R (USDCAD short taken; 2 USDJPY short h4_counter papíron). Kevés a minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - nincs egyértelmű ok a tiltásra.
-GENERATED;2026.12.09 08:55
-VALID_UNTIL;2026.12.09 10:15
+GENERATED;2026.12.09 09:55
+VALID_UNTIL;2026.12.09 11:15
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
