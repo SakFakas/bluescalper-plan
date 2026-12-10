@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.10 07:45 friss (7 pár), árak mozognak, spread 2-5 pont -> ENABLED;1.
-# WAIT: 4 db. NZDUSD short, GBPUSD short, USDJPY long: engedve (nincs hír 13:30-ig, nincs döntő szint a cél előtt). USDCHF long: elvetve (SNB 08:30).
-# Hír (~08:00-11:00): 08:30 SNB kamatdöntés, 09:00 SNB sajtótájékoztató (CHF) -> blackout 08:30-09:30. Később: 13:30 US CPI + segélykérelmek (USD).
-# Tanulság (12.03 07:00 UTC óta): 4 lezárt trade: taken USDCAD short -1R, GBPUSD long +2R; papíron 2 USDJPY short h4_counter -1R. Kevés a minta, a szabályok nem változnak.
-# ALLOW: both mindenhol - a CHF kockázatot a blackout és a REJECT fedi le.
-GENERATED;2026.12.10 07:53
-VALID_UNTIL;2026.12.10 09:13
+# Adat: META utc=2026.12.10 08:45 friss (7 pár), árak mozognak, spread 3-5 pont -> ENABLED;1.
+# WAIT: 2 db. NZDUSD short, USDJPY long: engedve (nincs releváns hír 13:30-ig, nincs döntő szint a cél előtt, normál spread). Új CHF setup nincs.
+# Hír (~09:00-12:00): SNB döntés 08:30 már kijött, 09:00 SNB sajtótájékoztató (CHF) -> blackout 08:30-09:30. Később: 13:30 US CPI (USD).
+# Tanulság (12.03 07:00 UTC óta): taken 2 lezárt (USDCAD short -1R, GBPUSD long +2R); h4_counter papíron 2x -1R (a szűrő eddig jó); elvetett USDCHF long (SNB) papíron +2R lett volna. Egy eset, a hírszabály nem változik.
+# ALLOW: both mindenhol - a CHF kockázatot a blackout fedi le.
+GENERATED;2026.12.10 08:53
+VALID_UNTIL;2026.12.10 10:13
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
@@ -14,5 +14,4 @@ ALLOW;USDCHF;both
 ALLOW;USDCAD;both
 ALLOW;AUDUSD;both
 ALLOW;NZDUSD;both
-REJECT;USDCHF-202612100745;SNB kamatdontes 08:30 UTC a belepes varhato idejeben / a trade elso oraiban
 BLACKOUT;2026.12.10 08:30;2026.12.10 09:30;CHF
