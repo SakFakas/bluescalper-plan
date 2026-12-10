@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.10 13:45 friss (7 pár), árak mozognak, spread 2-5 pont -> ENABLED;1.
-# WAIT: 1 db (USDJPY long 0745), engedve: a 13:30 US CPI már lement, a 2R cél (~161.19) a mai csúcsok alatt van.
-# Hír (~14:00-17:00): nincs nagy hatású esemény a pároinkra -> nincs blackout. (18:00 US 30 éves aukció, nem tiltjuk.)
+# Adat: META utc=2026.12.10 14:45 friss (7 pár), árak mozognak, spread 2-5 pont -> ENABLED;1.
+# WAIT: 0 db, nincs mit elvetni.
+# Hír (~15:00-18:00): nincs ismert nagy hatású esemény a pároinkra (SNB és US CPI már lement) -> nincs blackout. (18:00 US 30 éves aukció, nem tiltjuk.)
 # Tanulság (12.03 07:00 UTC óta): taken 3 lezárt (+2R, -1R, -1R) = 0R; h4_counter papíron 3x -1R (a szűrő eddig jó); elvetett USDCHF long (SNB) papíron +2R. Kis minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - egyik irány tiltására sincs egyértelmű ok.
-GENERATED;2026.12.10 13:52
-VALID_UNTIL;2026.12.10 15:12
+GENERATED;2026.12.10 14:52
+VALID_UNTIL;2026.12.10 16:12
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
