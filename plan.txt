@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.11 08:45 friss (7 pár), M15 árak mozognak, spread 3-5 pont -> ENABLED;1.
+# Adat: META utc=2026.12.11 09:45 friss (7 pár), M15 árak mozognak, spread 3-5 pont -> ENABLED;1.
 # WAIT: 0 db, nincs mit elvetni.
-# Hír (~09:00-12:00): nagy hatású eseményt nem találtam (UK GDP 07:00 lezajlott; Waller beszéd 19:00, az ablakon kívül) -> nincs BLACKOUT.
+# Hír (~10:00-13:00): nagy hatású eseményt nem találtam (UK GDP 07:00 lezajlott; Fed-beszédek 19:00-tól, az ablakon kívül) -> nincs BLACKOUT.
 # Tanulság (12.03 07:00 UTC óta): taken 3 lezárt (+2R, -1R, -1R) = 0R; h4_counter papíron 3x -1R (a szűrő eddig jó); elvetett USDCHF long (SNB) papíron +2R. Kis minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - egyik irány tiltására sincs egyértelmű ok.
-GENERATED;2026.12.11 08:52
-VALID_UNTIL;2026.12.11 10:12
+GENERATED;2026.12.11 09:52
+VALID_UNTIL;2026.12.11 11:12
 ENABLED;1
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
