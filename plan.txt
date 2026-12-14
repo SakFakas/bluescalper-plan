@@ -1,12 +1,12 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.12 19:45 (kb. 44 órás), hétfő reggel óta nem jött export -> az EA / gép valószínűleg nem fut -> ENABLED;0.
+# Adat: META utc=2026.12.12 19:45 (kb. 45 órás), hétfő reggel óta nem jött export -> az EA / gép valószínűleg nem fut -> ENABLED;0.
 # Az adatleállásról értesítés ment 2026.12.14 ~07:55 UTC-kor; amíg az állapot változatlan, nem kell ismételni.
 # WAIT: 0 db (a régi setups.csv alapján), nincs mit elvetni.
-# Hír (~16:00-19:00): nem találtam nagy hatású eseményt (kanadai CPI 13:30-kor már lement). Kedden US adat 13:30 körül.
+# Hír (~17:00-20:00): nem találtam nagy hatású eseményt. Kedden 13:30 körül US adat.
 # Tanulság (12.03 07:00 UTC óta): taken 3 lezárt (+2R, -1R, -1R) = 0R; h4_counter papíron 3x -1R; elvetett USDCHF long (SNB) papíron +2R. Kis minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - a tiltást az ENABLED;0 végzi.
-GENERATED;2026.12.14 15:52
-VALID_UNTIL;2026.12.14 17:12
+GENERATED;2026.12.14 16:53
+VALID_UNTIL;2026.12.14 18:13
 ENABLED;0
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
