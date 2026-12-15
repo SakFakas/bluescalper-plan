@@ -1,11 +1,11 @@
 # BlueScalper plan - óránkénti szűrő. Minden idő UTC.
-# Adat: META utc=2026.12.12 19:45 (kb. 83 órás), az export péntek óta áll -> az EA / gép nem fut -> ENABLED;0.
-# Az adatleállásról értesítés ment 2026.12.14 ~07:55 UTC-kor; amíg az állapot változatlan, nem ismétlem.
+# Adat: META utc=2026.12.12 19:45 (kb. 84 órás), az export péntek óta áll -> az EA / gép nem fut -> ENABLED;0.
+# Az adatleállásról értesítés már ment (2026.12.14); amíg az állapot változatlan, nem ismétlem.
 # WAIT: 0 db, nincs mit elvetni. Hírkeresés kihagyva (az EA úgysem kereskedik).
 # Tanulság (12.03 07:00 UTC óta): taken 3 lezárt (+2R, -1R, -1R) = 0R; h4_counter 3x -1R papíron; elvetett USDCHF long (SNB) papíron +2R. Kis minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - a tiltást az ENABLED;0 végzi.
-GENERATED;2026.12.15 06:53
-VALID_UNTIL;2026.12.15 08:13
+GENERATED;2026.12.15 07:53
+VALID_UNTIL;2026.12.15 09:13
 ENABLED;0
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
