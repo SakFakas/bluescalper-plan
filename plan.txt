@@ -4,8 +4,8 @@
 # WAIT: 0 db, nincs mit elvetni. Hírkeresés kihagyva (ENABLED;0 mellett az EA nem kereskedik).
 # Tanulság (12.03 07:00 UTC óta): kis minta, a szabályok nem változnak.
 # ALLOW: both mindenhol - a tiltást az ENABLED;0 végzi.
-GENERATED;2026.12.21 12:53
-VALID_UNTIL;2026.12.21 14:13
+GENERATED;2026.12.21 13:52
+VALID_UNTIL;2026.12.21 15:12
 ENABLED;0
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
