@@ -3,8 +3,8 @@
 # WAIT: 0 db, nincs mit elvetni. Hírkeresés kihagyva (ENABLED;0 mellett az EA nem kereskedik).
 # Tanulság (12.03 07:00 UTC óta, lezárt): taken 3 db (0R), h4_counter 3 db (-3R), rejected 1 db (+2R, SNB), no_retest 5 db (nincs R), invalidated 7 (cancelled). Kis minta, szabály nem változik.
 # ALLOW: both mindenhol - a tiltást az ENABLED;0 végzi.
-GENERATED;2026.12.30 09:53
-VALID_UNTIL;2026.12.30 11:13
+GENERATED;2026.12.30 10:53
+VALID_UNTIL;2026.12.30 12:13
 ENABLED;0
 ALLOW;EURUSD;both
 ALLOW;GBPUSD;both
